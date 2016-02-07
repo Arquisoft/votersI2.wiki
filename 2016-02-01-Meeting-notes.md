@@ -5,5 +5,6 @@
 * Andrea 
 * Pablo Barrientos
 * Luis Emilio Velasco
+* Roberto Fernandez Diaz
 
 ## Decisions taken
