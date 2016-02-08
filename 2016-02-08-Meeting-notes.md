@@ -17,3 +17,6 @@ The work of this first version of the [votersI2 project](https://github.com/Arqu
 * Create the login, successfully identified and change password pages using Spring.
 
 The first task will be done by Luis Emilio Velasco, the second one by Roberto Fernández and the last ones by Fabio Martínez, Andrea Vega and Pablo Menendez.
+
+
+Written by: Fabio Martinez
