@@ -1,4 +1,4 @@
-# Git good practices
+# Git best practices
 
 The aim of this page is to serve as an extension and reminder of the git seminar taught by [labra](https://github.com/labra).
 
