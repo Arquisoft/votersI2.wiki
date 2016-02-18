@@ -11,8 +11,8 @@ I know that it may be a lot of new stuff for the majority of you, but follow the
 As [labra](https://github.com/labra) mentioned, one of the most important things is to indicate your personal information, so that all the your commits will be labeled correctly. To do that, we must configure our name and email:
 
 ```
-$ git config --global user.name ‘Your Name’
-$ git config --global user.email ‘example@example.org’
+$ git config --global user.name "Your Name"
+$ git config --global user.email "example@example.org"
 ```
 
 Later, I will cover the workflow in git with branches, but at this moment let's trust me and configure this two things:
