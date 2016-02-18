@@ -27,4 +27,4 @@ If you also want to start the web interface, you just need to open a new _CMD_, 
 ```
 votersI2\web-app> mvn spring-boot:run
 ```
-This start the application at `localhost:8888`
+This command starts the application at `localhost:8888`.
